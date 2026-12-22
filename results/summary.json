@@ -1,0 +1,143 @@
+{
+  "dataset": "casino-rtp-monte-carlo",
+  "rounds_per_run": 1000000,
+  "base_seed": 20261222,
+  "house_edge_tiers": [
+    0.01,
+    0.02,
+    0.03
+  ],
+  "games": [
+    "dice",
+    "plinko",
+    "crash"
+  ],
+  "methodology": {
+    "dice": "Unit stake each round; win probability 0.495; payout multiplier (1-edge)/0.495.",
+    "plinko": "16-row Plinko board: bin index = popcount of 16 random bits (binomial walk); 17-bin payout ladder [100.0, 30.0, 9.0, 4.0, 2.0, 1.0, 0.5, 0.2, 0.2, 0.2, 0.5, 1.0, 2.0, 4.0, 9.0, 30.0, 100.0] scaled by (1-edge)/base_EV (base_EV=0.594696) so theoretical RTP = 1-edge.",
+    "crash": "Unit stake; auto cash-out at 2.00x; crash point max(1, (1-edge)/(1-u)); round wins when crash >= 2.00.",
+    "seeds": "Each (game, edge) run uses base_seed + game_index*100 + edge_index*10; Python random.Random is deterministic across runs.",
+    "returned": "Sum of payouts per unit stake over all rounds; empirical_rtp = returned / rounds."
+  },
+  "results": [
+    {
+      "game": "dice",
+      "house_edge": 0.01,
+      "theoretical_rtp": 0.99,
+      "rounds": 1000000,
+      "seed": 20261222,
+      "staked": 1000000.0,
+      "returned": 989014.0,
+      "empirical_rtp": 0.989014,
+      "rtp_diff": -0.000986,
+      "win_rate": 0.494507
+    },
+    {
+      "game": "dice",
+      "house_edge": 0.02,
+      "theoretical_rtp": 0.98,
+      "rounds": 1000000,
+      "seed": 20261232,
+      "staked": 1000000.0,
+      "returned": 978616.12,
+      "empirical_rtp": 0.978616,
+      "rtp_diff": -0.001384,
+      "win_rate": 0.494301
+    },
+    {
+      "game": "dice",
+      "house_edge": 0.03,
+      "theoretical_rtp": 0.97,
+      "rounds": 1000000,
+      "seed": 20261242,
+      "staked": 1000000.0,
+      "returned": 968267.72,
+      "empirical_rtp": 0.968268,
+      "rtp_diff": -0.001732,
+      "win_rate": 0.494116
+    },
+    {
+      "game": "plinko",
+      "house_edge": 0.01,
+      "theoretical_rtp": 0.99,
+      "rounds": 1000000,
+      "seed": 20261322,
+      "staked": 1000000.0,
+      "returned": 989258.29,
+      "empirical_rtp": 0.989258,
+      "rtp_diff": -0.000742,
+      "win_rate": 0.210149
+    },
+    {
+      "game": "plinko",
+      "house_edge": 0.02,
+      "theoretical_rtp": 0.98,
+      "rounds": 1000000,
+      "seed": 20261332,
+      "staked": 1000000.0,
+      "returned": 979130.82,
+      "empirical_rtp": 0.979131,
+      "rtp_diff": -0.000869,
+      "win_rate": 0.210049
+    },
+    {
+      "game": "plinko",
+      "house_edge": 0.03,
+      "theoretical_rtp": 0.97,
+      "rounds": 1000000,
+      "seed": 20261342,
+      "staked": 1000000.0,
+      "returned": 968135.11,
+      "empirical_rtp": 0.968135,
+      "rtp_diff": -0.001865,
+      "win_rate": 0.209851
+    },
+    {
+      "game": "crash",
+      "house_edge": 0.01,
+      "theoretical_rtp": 0.99,
+      "rounds": 1000000,
+      "seed": 20261422,
+      "staked": 1000000.0,
+      "returned": 990904.0,
+      "empirical_rtp": 0.990904,
+      "rtp_diff": 0.000904,
+      "win_rate": 0.495452
+    },
+    {
+      "game": "crash",
+      "house_edge": 0.02,
+      "theoretical_rtp": 0.98,
+      "rounds": 1000000,
+      "seed": 20261432,
+      "staked": 1000000.0,
+      "returned": 980738.0,
+      "empirical_rtp": 0.980738,
+      "rtp_diff": 0.000738,
+      "win_rate": 0.490369
+    },
+    {
+      "game": "crash",
+      "house_edge": 0.03,
+      "theoretical_rtp": 0.97,
+      "rounds": 1000000,
+      "seed": 20261442,
+      "staked": 1000000.0,
+      "returned": 970122.0,
+      "empirical_rtp": 0.970122,
+      "rtp_diff": 0.000122,
+      "win_rate": 0.485061
+    }
+  ],
+  "row_notes": {
+    "dice:0.01": "win chance 49.5%, payout (1-edge)/0.495, unit stake",
+    "dice:0.02": "win chance 49.5%, payout (1-edge)/0.495, unit stake",
+    "dice:0.03": "win chance 49.5%, payout (1-edge)/0.495, unit stake",
+    "plinko:0.01": "16-row binomial board, 17-bin normalised payout ladder, unit stake",
+    "plinko:0.02": "16-row binomial board, 17-bin normalised payout ladder, unit stake",
+    "plinko:0.03": "16-row binomial board, 17-bin normalised payout ladder, unit stake",
+    "crash:0.01": "auto cash-out 2.00x, crash=max(1, (1-edge)/(1-u)), unit stake",
+    "crash:0.02": "auto cash-out 2.00x, crash=max(1, (1-edge)/(1-u)), unit stake",
+    "crash:0.03": "auto cash-out 2.00x, crash=max(1, (1-edge)/(1-u)), unit stake"
+  }
+}
