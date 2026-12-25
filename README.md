@@ -1,5 +1,7 @@
 # casino-rtp-monte-carlo
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25626767.svg)](https://doi.org/10.5281/zenodo.25626767)
+
 Reproducible 1,000,000-round Monte Carlo RTP simulations for three casino game families — Dice, Plinko and Crash — across 1%, 2% and 3% house-edge tiers. MIT licensed, standard-library Python only.
 
 ## Files
@@ -48,3 +50,8 @@ Full precision and seeds are in `results/summary.csv` and `results/summary.json`
 ## License
 
 MIT. See `LICENSE`.
+
+## Citation
+
+Archived on Zenodo: concept DOI (all versions) https://doi.org/10.5281/zenodo.25626767 — this release v1.0.0: https://doi.org/10.5281/zenodo.25626768
+Archived source snapshot on Software Heritage: `swh:1:snp:00f0565c7310b5d672fb50c16a3f031674a7c1c1`

@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the archived version below."
+type: software
+title: "casino-rtp-monte-carlo"
+abstract: "Reproducible 1,000,000-round Monte Carlo RTP simulations for Dice, Plinko and Crash"
+version: "v1.0.0"
+license: MIT
+repository-code: "https://github.com/Kuldar-K/casino-rtp-monte-carlo"
+authors:
+  - family-names: "K"
+    given-names: "Kuldar"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.25626768"
+    description: "Zenodo version DOI for v1.0.0"
+  - type: doi
+    value: "10.5281/zenodo.25626767"
+    description: "Zenodo concept DOI (all versions)"
+  - type: swh
+    value: "swh:1:snp:00f0565c7310b5d672fb50c16a3f031674a7c1c1"
+    description: "Software Heritage snapshot"
