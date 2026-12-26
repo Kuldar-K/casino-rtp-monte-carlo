@@ -1,0 +1,41 @@
+site_name: Casino RTP Monte Carlo
+site_description: "Deterministic 1,000,000-round Monte Carlo RTP simulations for Dice, Plinko and Crash across 1%, 2% and 3% house-edge tiers."
+site_url: https://casino-rtp-monte-carlo.readthedocs.io/
+repo_url: https://github.com/Kuldar-K/casino-rtp-monte-carlo
+repo_name: Kuldar-K/casino-rtp-monte-carlo
+edit_uri: edit/main/docs/
+docs_dir: docs
+strict: true
+
+theme:
+  name: material
+  features:
+    - content.code.copy
+    - navigation.sections
+    - navigation.top
+    - search.highlight
+  palette:
+    - scheme: default
+      primary: deep purple
+      toggle:
+        icon: material/brightness-7
+        name: Switch to dark mode
+    - scheme: slate
+      primary: deep purple
+      toggle:
+        icon: material/brightness-4
+        name: Switch to light mode
+
+nav:
+  - Overview: index.md
+  - Methodology: methodology.md
+  - CLI and API: cli-and-api.md
+  - Benchmarks: benchmarks.md
+
+markdown_extensions:
+  - admonition
+  - tables
+  - toc:
+      permalink: true
+  - pymdownx.highlight
+  - pymdownx.superfences
