@@ -1,0 +1,25 @@
+# Casino RTP Monte Carlo
+
+> Deterministic 1,000,000-round Monte Carlo RTP simulations for Dice, Plinko and Crash across 1%, 2% and 3% house-edge tiers. Standard-library Python, MIT licensed, with committed CSV and JSON outputs.
+
+Nine runs (3 games x 3 edge tiers), one unit staked per round, `BASE_SEED = 20261222`, per-run seed `BASE_SEED + game_index*100 + edge_index*10`. Theoretical RTP is `1 - edge` in every row because payouts are normalised first: dice uses win chance 0.495 and multiplier `(1-edge)/0.495`; Plinko uses a 16-row binomial board with a 17-bin ladder scaled by `(1-edge)/0.594696`; crash cashes out at 2.00x with `crash = max(1, (1-edge)/(1-u))`. Observed `rtp_diff` stays inside two standard errors at 1,000,000 rounds.
+
+## Docs
+
+- [Overview](https://casino-rtp-monte-carlo.readthedocs.io/en/latest/): reproduce command, results snapshot, repository layout
+- [Methodology](https://casino-rtp-monte-carlo.readthedocs.io/en/latest/methodology/): seeds, game models, normalisation, statistical noise
+- [CLI and API](https://casino-rtp-monte-carlo.readthedocs.io/en/latest/cli-and-api/): how to run, output schema, Python functions, convergence pattern
+- [Benchmarks](https://casino-rtp-monte-carlo.readthedocs.io/en/latest/benchmarks/): all nine runs with seeds, residuals and win-rate checks
+
+## Project
+
+- [Source code](https://github.com/Kuldar-K/casino-rtp-monte-carlo)
+- [Zenodo concept DOI](https://doi.org/10.5281/zenodo.25626767)
+- [Zenodo release v1.0.0](https://doi.org/10.5281/zenodo.25626768)
+- [Public CSV dataset](https://huggingface.co/datasets/Kuldar-K/monte-carlo-rtp-benchmarks)
+- [Interactive lab](https://cryptogambling.best/tools/originals-rtp-lab/)
+
+## Optional
+
+- [Executed notebook](https://colab.research.google.com/github/Kuldar-K/casino-rtp-monte-carlo/blob/main/notebooks/demo.ipynb): convergence charts for Dice, Plinko and Crash at all three tiers
+- [README](https://github.com/Kuldar-K/casino-rtp-monte-carlo#readme)
