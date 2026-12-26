@@ -1,5 +1,8 @@
 # casino-rtp-monte-carlo
 
+[![Docs](https://readthedocs.org/projects/casino-rtp-monte-carlo/badge/?version=latest)](https://casino-rtp-monte-carlo.readthedocs.io/en/latest/)
+[![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Kuldar-K/casino-rtp-monte-carlo/blob/main/notebooks/demo.ipynb)
+
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25626767.svg)](https://doi.org/10.5281/zenodo.25626767)
 
 Reproducible 1,000,000-round Monte Carlo RTP simulations for three casino game families — Dice, Plinko and Crash — across 1%, 2% and 3% house-edge tiers. MIT licensed, standard-library Python only.
@@ -9,6 +12,9 @@ Reproducible 1,000,000-round Monte Carlo RTP simulations for three casino game f
 - `simulate.py` — deterministic simulator; fixed base seed 20261222, 1,000,000 rounds per run, 9 runs total.
 - `results/summary.csv` — one row per game/edge run with theoretical vs empirical RTP, seed, staked, returned, win rate.
 - `results/summary.json` — same results plus methodology notes.
+- `notebooks/demo.ipynb` — executed notebook: RTP convergence charts and the committed table.
+
+Documentation (MkDocs Material, source in `docs/*.md`): https://casino-rtp-monte-carlo.readthedocs.io/en/latest/
 
 ## Reproduce
 
